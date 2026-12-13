@@ -1,5 +1,5 @@
 /* CityNet service worker. Uygulama dosyalarını değiştirince SURUM'ü artır. */
-var SURUM = 'citynet-v4';
+var SURUM = 'citynet-v5';
 var KABUK = [
   './',
   'index.html',

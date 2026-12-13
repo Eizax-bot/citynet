@@ -52,6 +52,29 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 - Batu'nun adamı Çaka Çüko arabayı hareket eden trenin yanına sürdü: "Şimdi! Atlayın!" Ekip trene atladı.
 - Aldacı havalandırmadan hedef odanın üstüne sürünüp flashbang attı. Mehmet ile Akbaba kapıdan daldı. Mehmet tabancasıyla bir adamı, Aldacı tüfeğiyle diğerini indirdi.
 
+## Seans 3: Cenaze
+
+### Halka açık
+
+- Hareket hâlindeki bir trenin kokpitinde kart oynayan iki adam indirildi, trenden bir kasa kayboldu.
+- Hanako Takata'nın cenazesi bir krematoryumda yapıldı. Cenazede çalacak müzik grubu krematoryumun önünde, kendi vanının içinde indirilmiş hâlde bulundu. Onların logolu takımlarını giymiş başka üç müzisyen törende çaldı; solist berbat çaldı, diğer ikisi toparladı.
+- Tören başlayınca o sahte grubun solisti söz alıp konuştu: "Auranızla, sibernetik eşyalarınızla merhumu rahatsız ediyorsunuz." Salonda kimse etkilenmedi. Bir tek sumo güreşçisi cüssesindeki bir koruma etkilendi ve solisti birlikte çalmaya davet etti.
+- Tören sırasında Hanako Takata'nın tabutu sedyesiyle birlikte cenaze odasından kaçırıldı. Kapıdaki iki adam boğuldu, gassalın boğazı kesildi.
+- Ertesi gece Ayhan'ın CityNet hesabından Japonca tek bir gönderi düştü: "数えられた日々は、すぐに過ぎる。日を数え始めろ。" (Sayılı gün çabuk geçer. Gün saymaya başlayın.)
+
+### İlk elden bilenler
+
+- Trenin kokpitindeki iki adamı Aldacı ile Mehmet indirdi. Aldacı, Batu'nun istediği kasayı kucakladı, ekip Çaka Çüko'nun arabasına geri atladı. Çaka ekibi Batu'nun garajına götürdü. Teslimatını alan Batu'nun keyfi yerinde; araba ertesi sabah 10'da ekibi evden alacaktı.
+- Sabah Mehmet, Ayhan'ı aradı: "Bize gel, bugün işimiz var." Ayhan gitarıyla ve üstüne çok bol gelen bir takım elbiseyle geldi. Mehmet, Ayhan'ın gitarını kendi gitarının yanına koydurdu. Ayhan'ın telefonu çalınca Aldacı: "Oğlum, cenazeye gidiyoruz. Sessize al."
+- Çaka ekibi aldı ama krematoryumdan önce bir takımcıya uğradı. Aldacı ile Mehmet kişi başı 500 eb'ye pantolon, gömlek ve kravat aldı.
+- Krematoryumun önünde Ayhan cenaze grubundan imza isteyip dikkatlerini dağıttı. Ekip üç müzisyeni arkadan boğarak indirdi ve vana tıktı. Logolu takımlarını Mehmet, Ayhan ve Akbaba giydi; sahte grup onlardı.
+- İçeride Aldacı cenaze odasının önünde bekledi, tuvalette bir adamdan cenaze odasının kapısını açan kartı aşırdı. Mehmet ile Aldacı çiçek odasında kısa bir toplantı yaptı.
+- Tabut çıkınca Aldacı ile Akbaba kapıdaki iki adamı boğdu. Panikleyen gassalın boğazını Akbaba bıçağıyla kesti. Mehmet, Ayhan'a "Çıkıyoruz, hadi" yazıp bir kere çaldırdı. Tabut arabaya yüklendi, ekip Ayhan'sız yola çıktı.
+- Yolda Mehmet'in telefonu çaldı. Japonca konuşan bir ses: "Sayılı gün çabuk geçer. Saymaya başla."
+- Akbaba, Hanako'nun vücudundaki izleyiciyi söküp kırdı.
+- Çaka ekibi Fil'e götürdü. İşi gören Fil memnun kaldı ve kalan 1500 eb'yi hesaplara yatırdı.
+- Ayhan, cesedi çaldıkları çetenin elinde kaldı. Ölü mü diri mi, kimse bilmiyor. Kasada ne olduğu, Japonca sesin kim olduğu ve cesedi kimin elinden çaldıkları da bilinmiyor.
+
 ## Fragmanlar
 
 ### 2. Bölüm Fragmanı
@@ -68,6 +91,15 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 - Aldacı dağıtılmış konteynere giriyor, krom kolundan silah çıkıyor, ampul patlıyor: Aldacı'nın yemini.
 - Mehmet'in Pirana partisi: lazerler, dev pirana grafitileri, coşan kalabalık. Kaçan iki Pirana sahneye fırlayıp Mehmet'e sarılıyor, Mehmet "KONSEEEEER!" diye bağırıyor.
 
+## Özel videolar
+
+### Ayhan Anısına
+
+- Ayhan için bir sad edit. Gün batımında konteyner evin çatısında Ayhan gitar çalıyor, Mehmet yanında şarkı söylüyor, ikisi gülüşüyor; Aldacı duvara yaslanmış, belli belirsiz gülümsüyor.
+- "Söz Ayhan'ım" sahnesi ve Kayıt Dışı röportajı: Ayhan "Merhaba! Ben Ayhan... Aslında..." derken görüntü parazitleniyor, kayıt kesiliyor.
+- Gece, yağmur, aynı ara sokak. Ayhan'ın gitarı bir kasanın üstünde duruyor. Mehmet gelip yanına oturuyor: "Söz vermiştim Ayhan'ım..." Aldacı ile Akbaba sokağın girişinde, başları önde.
+- Kapanış: "AYHAN · Ateşböcekleri'nin gitaristi".
+
 ## CC-TV ve reklamlar
 
 - **CC-TV:** Şehrin haber kanalı, 7/24 yayında. Spikeri aşırı enerjik, abartılı neşeli, sahte TV gülümsemeli. Alt bantta bir başlık: "Smash satışları %300 arttı."
@@ -83,6 +115,8 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 - **NEON KİRAZ:** Constant City'nin dört kişilik pop kız grubu. İlk single'ı "Şifresi Sensin" (aşk, eğlence, gece hayatı; nakarat: "Sabaha kadar! Constant City, yak ışıkları"). Şarkıda rockerboy'lara ufak bir laf var: "Rockerboy'lar kızgın, bağırsın dursunlar". Şarkı CityNet'te, grubun gönderisinde çalıyor.
 - **Rastavrit:** Piranaların reggae grubu. Adı "Rasta" ile "istavrit"ten geliyor. İlk single'ı "Kravatlı Köpekbalığı" (liman, kaçakçılık, rüşvet, "ağ hep küçük balığa atılır"; nakarat: "Büyük balık, büyük balık"). Şarkı CityNet'te, grubun gönderisinde çalıyor.
 
+- **Aldacı, "Yarım Cümle":** Aldacı'nın Ayhan için söylediği tek şarkı. Yavaş, karanlık bir ballad; yarı konuşarak. "Ben şarkı söylemem. Bir kere söyleyeceğim. Senin için." diye açılıyor, nakaratı "Söz Ayhan'ım, söz". Ayhan'ın yarıda kalan "Ben Ayhan... aslında..." cümlesine gönderme yapıyor.
+
 ## Karakter videoları
 
 - **Aldacı:** Gece bir askeri üste, siyah zırh ve koyu gözlükle krom kolunu gösteriyor.
@@ -91,4 +125,4 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 
 ## Hesabı olmayanlar
 
-Siyahlı polisler, Hanako Takata (ölü).
+Siyahlı polisler, Hanako Takata (ölü), krematoryumdaki sumo cüsseli koruma, Japonca konuşan ses ve cesedi çaldıkları çete.
