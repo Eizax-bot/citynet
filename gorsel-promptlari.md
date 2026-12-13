@@ -78,11 +78,11 @@ Close-up photo of a cluttered tech workbench in a dim scrapyard workshop, year 2
 
 Cluttered 2045 cyberpunk nomad garage late at night, a tall heavyset bald man with a goatee, leather vest and heavily tattooed arms leaning back in a battered chair with his boots up on the hood of a modified muscle car, holding a small glass of steaming tea, a cracked wall screen glowing with a blurry news broadcast of a speeding train, a closed dented metal case half covered by a tarp in a corner cage, orange work lights mixed with dim neon, gritty Cyberpunk RED style, no text
 
-### s03-025 (Aldacı): bekliyor
+### s03-025 (Aldacı): tamam
 
 Close-up of a black armored tactical jacket draped over a scratched metal crate in a dark room at night, a cheap black smartphone half-visible in the inner pocket with its screen faintly glowing, a chrome cybernetic hand resting beside it, a small round pin badge with a black mourning ribbon pinned to the jacket lapel, cold cyan and pink neon light leaking in through a broken doorway, dust in the air, quiet and heavy mood, gritty 2045 Cyberpunk RED style, grainy cinematic lighting, no text
 
-### s03-026 (Mehmet): bekliyor
+### s03-026 (Mehmet): tamam
 
 Dim, ransacked shipping-container home in a 2045 cyberpunk city at four in the morning, graffiti-covered corrugated metal walls, two electric guitars leaning side by side against the wall, one battered black guitar covered in stickers and one plain sunburst guitar with a thin layer of dust and an untouched cable coiled beside it, a long-haired man with a thick mustache in a studded black leather jacket sitting on the floor with his back against the wall next to them, knees up, face lit only by the cold blue glow of the phone in his hands, rain streaking down a small window, faint pink and cyan neon leaking in from the street, lonely, quiet, sleepless mood, gritty Cyberpunk RED style, cinematic lighting, no text
 
