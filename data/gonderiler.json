@@ -1083,5 +1083,78 @@
     "gorsel_prompt": null,
     "begeni": 140,
     "yeniden": 12
+  },
+  {
+    "id": "s03-021",
+    "hesap": "aldaci",
+    "seans": 3,
+    "zaman": "Cenazeden sonraki gün, 08:05",
+    "metin": "Kurdele yas için değil. Hazırlık için. Hazırlanan vazgeçmiş sayılmaz.\nSen takma. Sen bağır. Bu evde bir ses açık kalsın.\nGitara kimse dokunmuyor. Tozlanırsa ben silerim. Sahibine temiz teslim.\nBir de uyu biraz. Gece nöbeti bende.",
+    "yanit_to": "s03-009",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 1200,
+    "yeniden": 190
+  },
+  {
+    "id": "s03-022",
+    "hesap": "mehmet",
+    "seans": 3,
+    "zaman": "Cenazeden sonraki gün, 08:30",
+    "metin": "ALDACI ŞARKI SÖYLEMİŞ!!! 😱🎤 Aynı konteynerde yaşadık, bir kere ıslık çaldığını duymadım. SAHNEYE HİÇ ÇIKMADAN, TEK ÇEKİMLE SOLO SINGLE!!! Bu şehirde adalet yok!!! 🔥\n\nNakarat da benim lafım. TELİF İSTİYORUM.\n\n...03:10'dan beri döngüde. Kaç kere dinlediğimi saymadım. Bu aralar sayacak başka şeyim var. Ayhan olsa sayardı. \"İki kere dinledim, Mehmet'e söylemeyin\" derdi. 🎸\n\nAma bir şeyi düzelteyim: \"Tek çekim, ikincisi yok\" diyorsun. VAR. İkinci çekimde Ayhan gitarla girecek, ben arkada vokal yapacağım (EVET, ARKADA, TARİHTE İLK DEFA), sen de köşede \"ben şarkı söylemem\" diye homurdanacaksın.\n\nCümlesini de sen bitirme. O cümleyi Ayhan bitirecek. Kendi sesiyle. 🤘",
+    "yanit_to": "s03-011",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 2200,
+    "yeniden": 310
+  },
+  {
+    "id": "s03-023",
+    "hesap": "aldaci",
+    "seans": 3,
+    "zaman": "Cenazeden sonraki gün, 11:40",
+    "metin": "İşten çıkarken kafa sayarım. Eski alışkanlık.\nDün de saydım. Yük tamam. Kapılar kapalı. Motor çalışıyor.\nYanlış şeyi saymışım.\nKimseyi geride bırakmam derdim. Bir daha diyebileceğim güne kadar demeyeceğim.",
+    "yanit_to": null,
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 1500,
+    "yeniden": 280
+  },
+  {
+    "id": "s03-024",
+    "hesap": "mehmet",
+    "seans": 3,
+    "zaman": "Cenazeden sonraki gün, 16:20",
+    "metin": "Bu gönderi konser gecesinin ertesi sabahı atılmış. 12 beğeni. SIFIR paylaşım. 📉\n\nKonser videolarını baştan izledim, HEPSİNİ. Bardak, ekran, polis, benim anarşi çağrım (TUTMADI, BİLİYORUM). Altlarında binlerce yorum. Arkada, ışığın tam düşmediği yerde bir gitarist çalıyor. Ona tek bir yorum yok. TEK BİR TANE!!! 😤\n\nBen de yazmamışım. Okumuşum, gülmüşüm, geçmişim. \"Alıştık\" demiş. Ben de alışmışım.\n\nBugün gülmüyorum.\n\nHerkesin bir hikâyesi var dedim, benimkini şehir ezberledi. Onunkini kimse dinlemedi. Ben dahil.\n\nO ZAMAN ŞİMDİ DİNLEYECEKSİNİZ!!! Ateşböcekleri'nin bir sonraki konserinde ışıkçıya ilk emir: SPOT GİTARİSTE!!! Solist karanlıkta kalsın, BİR KERE DE BEN KALAYIM!!! Gitaristi olmayan sahneye ben de çıkmam. ⚡🎸🔥",
+    "yanit_to": null,
+    "gorsel": "gorseller/gonderi/s03-024.jpg",
+    "gorsel_prompt": null,
+    "begeni": 5200,
+    "yeniden": 1600,
+    "alinti": "s01-004"
+  },
+  {
+    "id": "s03-025",
+    "hesap": "aldaci",
+    "seans": 3,
+    "zaman": "Cenazeden sonraki gün, 23:50",
+    "metin": "Bu akşam telefonumu sessize aldım. İç cebe koydum. On kere çaldırttım.\nÜçünü hissettim.\nAyhan'a o gün her şey bol geliyordu. Takım da, iş de.\nO telefonu şimdi başkası taşıyor. Ben aradığımda hissedecek. Bir kere çaldırmayacağım.",
+    "yanit_to": null,
+    "gorsel": null,
+    "gorsel_prompt": "Close-up of a black armored tactical jacket draped over a scratched metal crate in a dark room at night, a cheap black smartphone half-visible in the inner pocket with its screen faintly glowing, a chrome cybernetic hand resting beside it, a small round pin badge with a black mourning ribbon pinned to the jacket lapel, cold cyan and pink neon light leaking in through a broken doorway, dust in the air, quiet and heavy mood, gritty 2045 Cyberpunk RED style, grainy cinematic lighting, no text",
+    "begeni": 2100,
+    "yeniden": 430
+  },
+  {
+    "id": "s03-026",
+    "hesap": "mehmet",
+    "seans": 3,
+    "zaman": "Cenazeden iki gün sonra, 04:44",
+    "metin": "04:44.\n\nUyanığım. Dün gece bu saatte telefonum titredi. Bu gece ben titriyorum.\n\nJaponca bilmem. Ama kulağımda hâlâ çalıyor: \"kazoerareta hibi wa... sugu ni sugiru...\" Bilmediğim bir dilde ezberlediğim ilk şarkı. Nakaratı berbat.\n\nMesajlarımızın en altında hâlâ benim satırım duruyor: \"Çıkıyoruz, hadi.\" Bir kere çaldırdım. Bir kere. Çaka iki saniye beklemiş. Ben neden ikinci kez çaldırmadım?\n\nİKİ.\n\nBatu \"rakamsız sayım hayra alamet değil\" diyor. Benim sayımın sonunda rakam yok abi. AYHAN VAR!!! Kapıdan girdiği gün sayım biter, KONSEEEEER BAŞLAR!!! 🔥🎸🤘",
+    "yanit_to": null,
+    "gorsel": null,
+    "gorsel_prompt": "Dim, ransacked shipping-container home in a 2045 cyberpunk city at four in the morning, graffiti-covered corrugated metal walls, two electric guitars leaning side by side against the wall, one battered black guitar covered in stickers and one plain sunburst guitar with a thin layer of dust and an untouched cable coiled beside it, a long-haired man with a thick mustache in a studded black leather jacket sitting on the floor with his back against the wall next to them, knees up, face lit only by the cold blue glow of the phone in his hands, rain streaking down a small window, faint pink and cyan neon leaking in from the street, lonely, quiet, sleepless mood, gritty Cyberpunk RED style, cinematic lighting, no text",
+    "begeni": 3800,
+    "yeniden": 720
   }
 ]
