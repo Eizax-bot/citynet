@@ -46,35 +46,35 @@ Aggressive 2045 cyberpunk energy drink advertisement, an acid-green aluminum can
 
 ## Gönderi görselleri: Seans 3
 
-### s03-001 (CC-TV): bekliyor
+### s03-001 (CC-TV): tamam
 
 Grainy 2045 cyberpunk press photo inside a crematorium funeral hall moments after a theft, an empty coffin platform where the stretcher is missing, white chrysanthemum wreaths and knocked-over flower stands, drifting incense smoke, mourners in black suits with chrome cybernetic arms and glowing eye implants turning around in shock, a giant sumo-wrestler-sized bodyguard in a tight black suit standing bewildered in the middle of the room, two security men lying by an open doorway in the background, harsh camera flash, cold fluorescent light mixed with neon reflections, Cyberpunk RED aesthetic, no text
 
-### s03-002 (Hayat Hattı): bekliyor
+### s03-002 (Hayat Hattı): tamam
 
 Heavily armored white and black ambulance van parked in front of a brutalist concrete crematorium in a 2045 cyberpunk city at midday, smoggy grey sky, tall chimney with thin pale smoke, white chrysanthemum funeral wreaths by the entrance, a plain dark band van with its side door half open parked at the curb nearby, two medics in tactical body armor standing beside the ambulance with arms crossed, waiting and not helping, red emergency lights glowing faintly, cold corporate advertising photo, muted colors, gritty Cyberpunk RED style, no text
 
-### s03-003 (OtoPilot): bekliyor
+### s03-003 (OtoPilot): tamam
 
 Solemn 2045 cyberpunk funeral service advertisement, a sleek driverless white and chrome robotaxi hearse with a glowing teal light strip parked in front of a brutalist concrete crematorium with a tall smoking chimney, the driver's seat visibly empty through rain-streaked glass, a black lacquered coffin secured inside the long rear window by glowing teal locks, mourners in black suits holding umbrellas in the background, soft rain, cyan and pink neon reflections on wet asphalt, calm glossy corporate advertisement photography, Cyberpunk RED aesthetic, no logos, no text
 
-### s03-004 (Çaka Çüko): bekliyor
+### s03-004 (Çaka Çüko): tamam
 
 Wild selfie from the driver's seat of a battered, dust-covered black off-road muscle car tearing out of a gravel parking lot at overcast midday, 2045 Cyberpunk RED city: the driver is a wiry, sunburnt man with old aviator driving goggles pushed up on his forehead, a red paisley bandana around his neck and a worn sleeveless leather vest, grinning like a maniac at the camera with one hand on the wheel; through the rear window a grey concrete crematorium with a tall smokestack shrinks into the distance behind a cloud of tire smoke and flying gravel; the back seat is a blur of passengers in cheap black suits and ties; dirty streets, flickering neon signs, gritty cinematic look, motion blur, no text
 
-### s03-005 (Fil): bekliyor
+### s03-005 (Fil): tamam
 
 Close-up of a large, weathered older man's hands closing a worn leather notebook on a scratched wooden desk, a fountain pen resting on top, a half-full Turkish tea glass beside it, the sleeve of a long brown wool coat and an old analog wristwatch visible, rain-streaked window behind casting pink and cyan neon light from a dirty 2045 cyberpunk city street, quiet and heavy mood, Cyberpunk RED style, cinematic lighting, no text
 
-### s03-006 (Smash): bekliyor
+### s03-006 (Smash): tamam
 
 Glossy 2045 cyberpunk advertisement, a matte black and chrome inhaler with a small black silk ribbon resting on white funeral lilies inside a dim, elegant crematorium hall, a thick plume of bright pink smoke curling into a big handlebar mustache whose tips droop slightly downward as if in mourning, rows of candles and soft violet neon light, rain-streaked tall windows showing a neon-lit city at night, Cyberpunk RED aesthetic, commercial product photography, no text
 
-### s03-008 (Akbaba): bekliyor
+### s03-008 (Akbaba): tamam
 
 Close-up photo of a cluttered tech workbench in a dim scrapyard workshop, year 2045, Cyberpunk RED style. A heavy, scratched metal cybernetic left hand rests next to a tiny tracking chip cracked in two, exposed micro-wires, its tiny red LED dead. Pliers, a jeweler's magnifier lamp casting cold cyan light, oily rags, spare servo parts, desert dust on the table. Behind it, a tight black suit jacket with a burst left sleeve seam hangs over the back of a chair. Grainy, moody, gritty neon light, no text
 
-### s03-010 (Batu Yabanoğlu): bekliyor
+### s03-010 (Batu Yabanoğlu): tamam
 
 Cluttered 2045 cyberpunk nomad garage late at night, a tall heavyset bald man with a goatee, leather vest and heavily tattooed arms leaning back in a battered chair with his boots up on the hood of a modified muscle car, holding a small glass of steaming tea, a cracked wall screen glowing with a blurry news broadcast of a speeding train, a closed dented metal case half covered by a tarp in a corner cage, orange work lights mixed with dim neon, gritty Cyberpunk RED style, no text
 

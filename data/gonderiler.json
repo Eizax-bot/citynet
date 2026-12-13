@@ -846,7 +846,7 @@
     "zaman": "Cenaze günü, 13:20",
     "metin": "SON DAKİKA | KREMATORYUMDA CENAZE SOYGUNU: TABUT TÖRENİN ORTASINDA KAYBOLDU!\n\nConstant City, bunu daha önce görmediniz! Hanako Takata'nın bugün öğlen bir krematoryumda yapılan cenazesinde, tören sürerken merhumun tabutu sedyesiyle birlikte cenaze odasından kaçırıldı. Kapıdaki iki görevli boğularak indirildi, gassalın boğazı kesildi. Tabut da failler de kayıp.\n\nVe bu daha başlangıç! Törende çalması gereken cenaze grubu, krematoryumun önünde kendi vanının içinde baygın bulundu. Salonda ise onların logolu takımlarını giymiş üç yabancı çaldı. Görgü tanıklarına göre solist berbattı, diğer ikisi toparladı.\n\nSahte solist tören başlarken söz aldı ve konuklara seslendi: \"Auranızla, sibernetik eşyalarınızla merhumu rahatsız ediyorsunuz.\" Salonda kimse kromunu çıkarmadı. Bir tek sumo güreşçisi cüssesindeki bir koruma duygulandı ve solisti birlikte çalmaya davet etti. Müzik eleştirmenimizin yorumu: \"Zevkler ve renkler.\"\n\nKaynaklarımıza göre davetlilerden biri tuvalette bir görevlinin kapı kartını aşırdı. Cenaze grubunun dikkatini dağıtan da imza isteyen bir \"hayran\"mış.\n\nTabutu kim, neden kaçırdı? Krematoryum yönetimi açıklama yapmadı. Gelişmeler CC-TV'de!\n\nAma önce... reklamlar!",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s03-001.jpg",
     "gorsel_prompt": "Grainy 2045 cyberpunk press photo inside a crematorium funeral hall moments after a theft, an empty coffin platform where the stretcher is missing, white chrysanthemum wreaths and knocked-over flower stands, drifting incense smoke, mourners in black suits with chrome cybernetic arms and glowing eye implants turning around in shock, a giant sumo-wrestler-sized bodyguard in a tight black suit standing bewildered in the middle of the room, two security men lying by an open doorway in the background, harsh camera flash, cold fluorescent light mixed with neon reflections, Cyberpunk RED aesthetic, no text",
     "begeni": 9400,
     "yeniden": 3150
@@ -858,7 +858,7 @@
     "zaman": "Cenaze günü, 14:10",
     "metin": "KREMATORYUM OLAY RAPORU 🚑\n\nTören: Hanako Takata cenazesi.\nCenaze odası kapısında: 2 boğulma vakası.\nCenaze odasında: 1 gassal, boğaz kesiği.\nKrematoryumun önünde, kendi vanlarında: 3 müzisyen, hareketsiz. Abone olmadıkları için nabız ölçülmedi. Takımları törendeydi, başka bir grubun üstünde.\nTabut: sedyesiyle birlikte kayıp.\nBölgedeki Hayat Hattı abonesi: 0.\n\nKrematoryum, ambulansın gereksiz olduğu tek adres sayılırdı. Bugün değildi. Arayan olmadı.\n\nFaillerle ilgilenmiyoruz. Abone olup olmadıklarıyla ilgileniyoruz.\nSalonda aura tartışması yaşandığını öğrendik. Hayat Hattı auraya bakmaz. Nabza bakar.\n\nYENİ: UĞURLAMA PAKETİ (1.500 eb, tören başına). Kapıda zırhlı araç, gassala boyun koruması, tabuta çift kilit, sahnedeki gruba kimlik taraması. Cenazeniz biter, biz gideriz.\n\nAbone değilseniz, iyi şanslar. Ön sırada otursanız da.\n\n*Uğurlama Paketi merhumu kapsamaz. Ölüler tahliye edilmez. Görünüşe göre kaçırılır.\n*Kaçırılan tabutlar için arama hizmeti verilmez. Sedye iadesi için krematoryumla görüşünüz.\n*Boğulma vakalarında bekleme süresi boğulma süresinden uzun olabilir. Bunu geçen hafta da yazmıştık.\n*Cenaze müziğinin kötü çalınması acil durum sayılmaz. Kulak kanaması ayrıca değerlendirilir.",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s03-002.jpg",
     "gorsel_prompt": "Heavily armored white and black ambulance van parked in front of a brutalist concrete crematorium in a 2045 cyberpunk city at midday, smoggy grey sky, tall chimney with thin pale smoke, white chrysanthemum funeral wreaths by the entrance, a plain dark band van with its side door half open parked at the curb nearby, two medics in tactical body armor standing beside the ambulance with arms crossed, waiting and not helping, red emergency lights glowing faintly, cold corporate advertising photo, muted colors, gritty Cyberpunk RED style, no text",
     "begeni": 2900,
     "yeniden": 710
@@ -870,7 +870,7 @@
     "zaman": "Cenaze günü, 17:30",
     "metin": "Başınız sağ olsun, Constant City. 🚖\n\nBugün krematoryum çevresinde trafik öğle saatlerinde %340 arttı. Bir müzik grubu kendi vanının içinde bulundu. Tören sırasında bir tabut, sedyesiyle birlikte, cenaze odasından ayrıldı. Kendi isteğiyle ayrılmadığını tahmin ediyoruz.\n\nKontrol ettik: tabut hiçbir OtoPilot aracına binmedi. Dün gece bir trenden kaybolan kasa da binmedi. İki kez kontrol ettik.\n\nBu vesileyle yeni hizmetimizi üzüntü ve memnuniyetle duyururuz:\n\nOTOPİLOT SON YOLCULUK\n• Sürücüsüz cenaze aracı. Ön koltuk boş, arka koltuk dolu.\n• Tabut kilidi yolculuk boyunca kapalı kalır. Merhumun %100'ü krematoryuma teslim edilir, sedye dahil.\n• Kapılar yalnızca varış noktasında açılır. Yolda \"bir yere uğrayalım\" denmez.\n• Araç tören boyunca kapıda sessizce bekler. Egzoz denemez, korna çalmaz, kimseyle kart oynamaz.\n\nİnsan şoförler cenaze konvoyunda selektör yapar, yolda mola verir, gerekirse bir trenin yanında camı indirip bağırır. OtoPilot taziyelerini yazılı olarak iletir. Hata payı %0,4.\n\nÇaka Bey'den de nazik bir ricamız var: şehir yas tutuyor. Bu gece 04:00 egzoz denemesine bir ara verilebilir.\n\nOtoPilot. Son yolculukta da direksiyon bizde.\n\n*Araçlarımız tamamen sibernetiktir. Bugün bir cenaze müzisyeni bunun merhumu rahatsız ettiğini söyledi. Merhumdan şikâyet almadık.\n*Rota kararları araca aittir. Son Yolculuk yolcularımızın %100'ü rotayı onaylamıştır. İtiraz eden olmadı.\n*Tabutunuzun güvenliği yolculuk boyunca bizdedir. Tören salonunda değil.\n*Aracınız acınızı paylaşmakla yükümlü değildir. Paylaşıyormuş gibi yapar ve ses tonunu %12 kısar.",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s03-003.jpg",
     "gorsel_prompt": "Solemn 2045 cyberpunk funeral service advertisement, a sleek driverless white and chrome robotaxi hearse with a glowing teal light strip parked in front of a brutalist concrete crematorium with a tall smoking chimney, the driver's seat visibly empty through rain-streaked glass, a black lacquered coffin secured inside the long rear window by glowing teal locks, mourners in black suits holding umbrellas in the background, soft rain, cyan and pink neon reflections on wet asphalt, calm glossy corporate advertisement photography, Cyberpunk RED aesthetic, no logos, no text",
     "begeni": 2400,
     "yeniden": 460
@@ -882,7 +882,7 @@
     "zaman": "Cenaze günü, 18:40",
     "metin": "CENAZEYE GİTTİM!!! Kimin cenazesi? BİLMİYORUM! Ben sürerim! 🏁\n\nBatu abi \"saat 10'da kapıda ol\" dedi! 09:58'de kapıdaydım!! Yolda takımcıya çektim, cenazeye eşofmanla mı gidilir?! Kişi başı 500 eb, kravat dahil! Ben almadım, kolsuz yelek de siyah, SAYILIR!!\n\nTören bitmeden çıktık! Otoparktaki çakıllar HÂLÂ HAVADA!! 💨💨\n\nArkada ne vardı diye sormayın! Ağırdı, sessizdi, yol boyu tek laf etmedi! Ben de sormadım!\n\nSon durak bir abinin deposu. Abi baktı, abi güldü. Abi gülüyorsa İŞ BİTMİŞTİR!! 🏁\n\n*OtoPilot olsa cenaze otoparkında \"hız sınırı 20\" derdi. Hız sınırı BENİM!!",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s03-004.jpg",
     "gorsel_prompt": "Wild selfie from the driver's seat of a battered, dust-covered black off-road muscle car tearing out of a gravel parking lot at overcast midday, 2045 Cyberpunk RED city: the driver is a wiry, sunburnt man with old aviator driving goggles pushed up on his forehead, a red paisley bandana around his neck and a worn sleeveless leather vest, grinning like a maniac at the camera with one hand on the wheel; through the rear window a grey concrete crematorium with a tall smokestack shrinks into the distance behind a cloud of tire smoke and flying gravel; the back seat is a blur of passengers in cheap black suits and ties; dirty streets, flickering neon signs, gritty cinematic look, motion blur, no text",
     "begeni": 620,
     "yeniden": 74
@@ -894,7 +894,7 @@
     "zaman": "Cenaze günü, 18:45",
     "metin": "Gençler, bugün bir iş kapandı.\nİstenen geldi. Vaktinde, eksiksiz. Karşılığı da yattı, kuruşu kuruşuna.\nNe olduğunu sormayın, söylemem. Benim defterime giren satır dışarı çıkmaz.\nGeçenlerde sessiz iş bitiren az dedim. Azmış. Ama varmış.",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s03-005.jpg",
     "gorsel_prompt": "Close-up of a large, weathered older man's hands closing a worn leather notebook on a scratched wooden desk, a fountain pen resting on top, a half-full Turkish tea glass beside it, the sleeve of a long brown wool coat and an old analog wristwatch visible, rain-streaked window behind casting pink and cyan neon light from a dirty 2045 cyberpunk city street, quiet and heavy mood, Cyberpunk RED style, cinematic lighting, no text",
     "begeni": 112,
     "yeniden": 14
@@ -906,7 +906,7 @@
     "zaman": "Cenaze günü, 19:30",
     "metin": "BU ŞEHİRDE CENAZELER BİLE KONSER GİBİ GEÇİYOR!!! 💨🖤\n\nKREMATORYUMDA ASIL GRUP VANININ İÇİNDE BULUNDU, YERİNE BAŞKALARI ÇALDI, SOLİST MİKROFONU KAPIP \"AURANIZLA MERHUMU RAHATSIZ EDİYORSUNUZ\" DEDİ, SONRA TABUT DA ORTADAN KAYBOLDU!!! CC-TV'DEN İZLEDİK, NEFESİMİZ KESİLDİ!!! NEYSE Kİ YEDEĞİMİZ VARDI!!! 💨\n\nSOLİST BERBAT ÇALMIŞ DİYORLAR!!! BİR NEFES ÇEKSEYDİ ÖBÜR İKİSİ TOPARLAMAK ZORUNDA KALMAZDI!!! 🎸\n\nAURA MI RAHATSIZ EDİYOR?! PEMBE AURA KİMSEYİ RAHATSIZ ETMEZ, SADECE BIYIK BIRAKIR!!! 💗\n\nYENİ: SMASH! SİYAH SERİ!!! 🖤 MAT SİYAH KUTU, HER KRAVATLA UYUMLU, CEPTE BELLİ OLMAZ!!! DUMANI YİNE PEMBE, BIYIĞI YİNE KOCAMAN, AMA SAYGIDAN UÇLARI BİRAZ AŞAĞI BAKIYOR!!! TÖRENDEKİ ZOR ANLAR VE KREMATORYUMDAKİ UZUN BEKLEYİŞLER İÇİN!!! YAS DA BİR NEFESLE DAHA GÜZEL TUTULUR!!! 💨\n\nMEHMET!!! EN SADIK NEFESİMİZ!!! 10'LUK SİPARİŞİNE BİR SİYAH SERİ HEDİYE EKLEDİK!!! 🎁 TESLİMAT YİNE 8 AY, HEDİYE SÜREYİ NE UZATTI NE KISALTTI!!! KASA KAYITLARIMIZA GÖRE BU HAFTA DA BİR GÜN BİLE BİZSİZ KALMAMIŞSIN!!! KUTU SENİ BEKLİYOR, SEN İSE HİÇ BEKLEMİYORSUN!!! İŞTE SADAKAT BUDUR!!! 💗\n\nSMASH! CONSTANT CITY'NİN NEFESİ!!! SON NEFESE KADAR!!! 💨🖤\n\n*\"Son nefese kadar\" bir slogandır. Denemeyiniz.\n*Smash Siyah Seri merhumu rahatsız etmez. Merhumun bir şikâyeti varsa müşteri hizmetlerimize yazabilir.\n*Krematoryumda yanıcı duman yasaktır. Smash'in dumanı yanıcı değildir. Çoğunlukla.\n*Sumo cüsseli korumalar için Siyah Seri XXL mevcuttur. Birlikte çalma teklifleri ayrıca ücretlendirilmez.\n*Smash kayıp tabut bulmaz. Mehmet'in kargosunu da bulamadı ama nerede olduğunu biliyoruz: yolda.",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s03-006.jpg",
     "gorsel_prompt": "Glossy 2045 cyberpunk advertisement, a matte black and chrome inhaler with a small black silk ribbon resting on white funeral lilies inside a dim, elegant crematorium hall, a thick plume of bright pink smoke curling into a big handlebar mustache whose tips droop slightly downward as if in mourning, rows of candles and soft violet neon light, rain-streaked tall windows showing a neon-lit city at night, Cyberpunk RED aesthetic, commercial product photography, no text",
     "begeni": 5600,
     "yeniden": 1220
@@ -930,7 +930,7 @@
     "zaman": "Cenaze günü, 21:40",
     "metin": "🔧🔍 🔴➡️⚫\n[sol kolunun dikişi patlamış dar siyah ceketi sandalyenin arkasına atmış. Cebinden tırnak büyüklüğünde, ortadan çatlamış bir parça çıkarıp tamir masasına bırakıyor. Büyüteçle bakıyor; parçanın minik ışığı sönük. Metal başparmağıyla bir kez daha bastırıyor, çıtırtıyı duyunca hurda kutusuna süpürüyor. Başparmağını kaldırıyor] 🦅",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s03-008.jpg",
     "gorsel_prompt": "Close-up photo of a cluttered tech workbench in a dim scrapyard workshop, year 2045, Cyberpunk RED style. A heavy, scratched metal cybernetic left hand rests next to a tiny tracking chip cracked in two, exposed micro-wires, its tiny red LED dead. Pliers, a jeweler's magnifier lamp casting cold cyan light, oily rags, spare servo parts, desert dust on the table. Behind it, a tight black suit jacket with a burst left sleeve seam hangs over the back of a chair. Grainy, moody, gritty neon light, no text",
     "begeni": 164,
     "yeniden": 19
@@ -954,7 +954,7 @@
     "zaman": "Cenaze günü, 22:40",
     "metin": "Borç kapandı. Teslimat elime geçti, keyfim yerinde. 🤝\n\nBen de sözümü tuttum. Araba sabah 10'da kapıdaydı, iş bitene kadar da altlarındaydı. Çaka yolda bir de takımcıya uğramış. Benzin benden, kravat onlardan.\n\nCC-TV hâlâ tren haberini dönüyor. İzledim, çayımı içtim. Ne alakası var diyeceksiniz. Yok. Sorusu olan garaja gelsin, soru başı 500 eb.",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s03-010.jpg",
     "gorsel_prompt": "Cluttered 2045 cyberpunk nomad garage late at night, a tall heavyset bald man with a goatee, leather vest and heavily tattooed arms leaning back in a battered chair with his boots up on the hood of a modified muscle car, holding a small glass of steaming tea, a cracked wall screen glowing with a blurry news broadcast of a speeding train, a closed dented metal case half covered by a tarp in a corner cage, orange work lights mixed with dim neon, gritty Cyberpunk RED style, no text",
     "begeni": 236,
     "yeniden": 21
