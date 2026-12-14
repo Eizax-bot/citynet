@@ -64,7 +64,7 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 
 ### İlk elden bilenler
 
-- Trenin kokpitindeki iki adamı Aldacı ile Mehmet indirdi. Aldacı, Batu'nun istediği kasayı kucakladı, ekip Çaka Çüko'nun arabasına geri atladı. Çaka ekibi Batu'nun garajına götürdü. Teslimatını alan Batu'nun keyfi yerinde; araba ertesi sabah 10'da ekibi evden alacaktı.
+- Trenin kokpitindeki iki adamı Aldacı ile Mehmet indirdi. Aldacı, Batu'nun istediği kasayı kucakladı; kasanın içinden çıkan cyberware çipi Batu'ya teslim edildi. Ekip Çaka Çüko'nun arabasına geri atladı. Çaka ekibi Batu'nun garajına götürdü. Teslimatı alan Batu'nun keyfi yerinde; karşılığında cenaze işi için kullanılacak aracı sağladı ve araba ertesi sabah 10'da ekibi evden alacaktı.
 - Sabah Mehmet, Ayhan'ı aradı: "Bize gel, bugün işimiz var." Ayhan gitarıyla ve üstüne çok bol gelen bir takım elbiseyle geldi. Mehmet, Ayhan'ın gitarını kendi gitarının yanına koydurdu. Ayhan'ın telefonu çalınca Aldacı: "Oğlum, cenazeye gidiyoruz. Sessize al."
 - Çaka ekibi aldı ama krematoryumdan önce bir takımcıya uğradı. Aldacı ile Mehmet kişi başı 500 eb'ye pantolon, gömlek ve kravat aldı.
 - Krematoryumun önünde Ayhan cenaze grubundan imza isteyip dikkatlerini dağıttı. Ekip üç müzisyeni arkadan boğarak indirdi ve vana tıktı. Logolu takımlarını Mehmet, Ayhan ve Akbaba giydi; sahte grup onlardı.
@@ -73,7 +73,7 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 - Yolda Mehmet'in telefonu çaldı. Japonca konuşan bir ses: "Sayılı gün çabuk geçer. Saymaya başla."
 - Akbaba, Hanako'nun vücudundaki izleyiciyi söküp kırdı.
 - Çaka ekibi Fil'e götürdü. İşi gören Fil memnun kaldı ve kalan 1500 eb'yi hesaplara yatırdı.
-- Ayhan, cesedi çaldıkları çetenin elinde kaldı. Ölü mü diri mi, kimse bilmiyor. Kasada ne olduğu, Japonca sesin kim olduğu ve cesedi kimin elinden çaldıkları da bilinmiyor.
+- Ayhan, cesedi çaldıkları çetenin elinde kaldı. Ölü mü diri mi, kimse bilmiyor. Kasanın içinden çıkan cyberware çipi Batu'ya teslim edildi. Japonca sesin kim olduğu ve cesedi çalan çetenin kimliği bilinmiyor.
 
 ## Fragmanlar
 
