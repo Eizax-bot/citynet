@@ -57,32 +57,35 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 ### Halka açık
 
 - Hareket hâlindeki bir trenin kokpitinde kart oynayan iki adam indirildi, trenden bir kasa kayboldu.
-- Hanako Takada'nın cenazesi bir krematoryumda yapıldı. Cenazede çalacak müzik grubu krematoryumun önünde, kendi vanının içinde indirilmiş hâlde bulundu. Onların logolu takımlarını giymiş başka üç müzisyen törende çaldı; solist berbat çaldı, diğer ikisi toparladı.
-- Tören başlayınca o sahte grubun solisti söz alıp konuştu: "Auranızla, sibernetik eşyalarınızla merhumu rahatsız ediyorsunuz." Salonda kimse etkilenmedi. Bir tek sumo güreşçisi cüssesindeki bir koruma etkilendi ve solisti birlikte çalmaya davet etti.
+- Hanako Takada'nın cenazesi bir krematoryumda yapıldı. Cenaze sıradan birinin değildi: Yakuza yapılanmasını andıran Tiger Claw çetesinin önemli isimlerinden biri son yolculuğuna uğurlanıyordu. Cenazede çalacak müzik grubu krematoryumun önünde, kendi vanının içinde indirilmiş hâlde bulundu. Onların logolu takımlarını giymiş başka üç müzisyen törende çaldı; solist berbat çaldı, diğer ikisi toparladı.
+- Tören sırasında merhumun büyük oğlu Araka Takada konuşma yaparken o sahte grubun solisti araya girdi: merhumun ruhunun huzursuz olduğunu, sıkıştığını ve onu hep birlikte özgürleştirmeleri gerektiğini anlattı. "Auranızla, sibernetik eşyalarınızla merhumu rahatsız ediyorsunuz." Konuşma tutmadı, salonda kimse etkilenmedi; güvenlik görevlileri solisti kenara çekip sakinleşmesini ve daha sonra gelmesini söyledi. Bir tek sumo güreşçisi cüssesindeki koruma Siko-Amo etkilendi ve solisti birlikte çalmaya davet etti.
 - Tören sırasında Hanako Takada'nın tabutu sedyesiyle birlikte cenaze odasından kaçırıldı. Kapıdaki iki adam boğuldu, gassalın boğazı kesildi.
 - Ertesi gece Ayhan'ın CityNet hesabından Japonca tek bir gönderi düştü: "数えられた日々は、すぐに過ぎる。日を数え始めろ。" (Sayılı gün çabuk geçer. Gün saymaya başlayın.)
 
 ### İlk elden bilenler
 
-- Trenin kokpitindeki iki adamı Aldacı ile Mehmet indirdi. Aldacı, Batu'nun istediği kasayı kucakladı, ekip Çaka Çüko'nun arabasına geri atladı. Çaka ekibi Batu'nun garajına götürdü. Teslimatını alan Batu'nun keyfi yerinde; araba ertesi sabah 10'da ekibi evden alacaktı.
-- Sabah Mehmet, Ayhan'ı aradı: "Bize gel, bugün işimiz var." Ayhan gitarıyla ve üstüne çok bol gelen bir takım elbiseyle geldi. Mehmet, Ayhan'ın gitarını kendi gitarının yanına koydurdu. Ayhan'ın telefonu çalınca Aldacı: "Oğlum, cenazeye gidiyoruz. Sessize al."
+- Trenin kokpitindeki iki adamı Aldacı ile Mehmet indirdi. Aldacı, Batu'nun istediği kasayı kucakladı, ekip Çaka Çüko'nun arabasına geri atladı. Çaka ekibi Batu'nun garajına götürdü. Trenden alınan şey bir cyberware çipiydi; ekip çipi Batu'ya teslim etti. Batu anlaşmadan memnun kaldı ve karşılığında cenaze soygunu için arabasını kiraladı, böylece bu işte ekibin yanında olduğunu gösterdi. Araba ertesi sabah 10'da ekibi evden alacaktı.
+- Sabah Mehmet, Ayhan'ı aradı: "Bize gel, bugün işimiz var." Ayhan bas gitarıyla ve babasından kalma, açık renkli, üstüne çok bol gelen bir takım elbiseyle geldi. Mehmet, Ayhan'ın gitarını kendi gitarının yanına koydurdu. Ayhan'ın telefonu çalınca Aldacı: "Oğlum, cenazeye gidiyoruz. Sessize al."
 - Çaka ekibi aldı ama krematoryumdan önce bir takımcıya uğradı. Aldacı ile Mehmet kişi başı 500 eb'ye pantolon, gömlek ve kravat aldı.
 - Krematoryumun önünde Ayhan cenaze grubundan imza isteyip dikkatlerini dağıttı. Ekip üç müzisyeni arkadan boğarak indirdi ve vana tıktı. Logolu takımlarını Mehmet, Ayhan ve Akbaba giydi; sahte grup onlardı.
-- İçeride Aldacı cenaze odasının önünde bekledi, tuvalette bir adamdan cenaze odasının kapısını açan kartı aşırdı. Mehmet ile Aldacı çiçek odasında kısa bir toplantı yaptı.
-- Tabut çıkınca Aldacı ile Akbaba kapıdaki iki adamı boğdu. Panikleyen gassalın boğazını Akbaba bıçağıyla kesti. Mehmet, Ayhan'a "Çıkıyoruz, hadi" yazıp bir kere çaldırdı. Tabut arabaya yüklendi, ekip Ayhan'sız yola çıktı.
-- Yolda Mehmet'in telefonu çaldı. Japonca konuşan bir ses: "Sayılı gün çabuk geçer. Saymaya başla."
+- İçeride Aldacı ceketsiz takımıyla bir güvenlik görevlisi gibi davranarak cenazeye sızdı, cenaze odasının önünde bekledi ve tuvalette güvenlik görevlilerinden birinden cesedin hazırlandığı odayı açan kartı aşırdı. Mehmet ile Aldacı çiçek odasında kısa bir toplantı yaptı.
+- Mehmet'in planı, Araka'nın konuşmasını bölüp kalabalığı tören alanından uzaklaştırmak ve Aldacı ile Akbaba'ya cesedi çalmaları için fırsat yaratmaktı. Zarlar tutmadı, plan başarısız oldu; bunu gören Aldacı ile Akbaba beklemeden harekete geçti.
+- Tabut çıkınca Aldacı ile Akbaba kapıdaki iki adamı boğdu. Panikleyen gassalın boğazını Akbaba bıçağıyla kesti. Mehmet, Ayhan'a "Çıkıyoruz, hadi" yazıp bir kere çaldırdı. Ceset, Batu'nun ayarladığı ve Çaka'nın kullandığı araca yüklendi.
+- Araç hareket ettiğinde Mehmet hâlâ cenaze alanındaydı. Aracın peşinden koştu, son anda kendini arabaya attı; Akbaba onu havada yakalayıp içeri çekti. Ekip Ayhan'sız yola çıktı. Ayhan müzisyen kılığında törende kalmıştı, kaçamadı.
+- Araç uzaklaştıktan sonra Mehmet, Ayhan'ı aradı. Telefonu Ayhan değil bir Tiger Claw üyesi açtı ve Japonca konuştu: "Sayılı gün çabuk geçer. Sen de günlerini saysan iyi olur."
 - Akbaba, Hanako'nun vücudundaki izleyiciyi söküp kırdı.
 - Çaka ekibi Fil'e götürdü. İşi gören Fil memnun kaldı ve kalan 1500 eb'yi hesaplara yatırdı.
-- Ayhan, cesedi çaldıkları çetenin elinde kaldı. Ölü mü diri mi, kimse bilmiyor. Kasada ne olduğu, Japonca sesin kim olduğu ve cesedi kimin elinden çaldıkları da bilinmiyor.
+- Ekip eve döndüğünde ev zaten darmadağındı. Mehmet'in gitarı ile Ayhan'ın bas gitarı yan yana, sırt sırta dayanmış duruyordu. Mehmet için bu artık başarısız bir planın hikâyesi değildi: bir kardeşini kaybetmişti.
+- Ayhan, Tiger Claw'ların eline geçti. Ölü mü diri mi, kimse bilmiyor. Telefonu açan Tiger Claw üyesinin kim olduğu ve cyberware çipinin ne olduğu bilinmiyor.
 
 ## Takada ailesi ve Tiger Claws
 
 Oyunda Yiğit'in açıkladıkları. Burada yazmayan ayrıntılar (örgütün diğer bölgeleri ve aileleri, rütbeler, işler, geçmişler) henüz bilinmiyor, uydurma.
 
-- **Tiger Claws:** Constant City'de üç bölgeyi yöneten örgüt. CityNet'te resmî hesabı var.
+- **Tiger Claws:** Constant City'de üç bölgeyi yöneten, Yakuza yapılanmasını andıran örgüt. CityNet'te resmî hesabı var. Ayhan onların elinde.
 - **Takada ailesi:** Tiger Claws çatısı altında. Hanako Takada'nın yönettiği en büyük aile/kol, Şişli ve Kağıthane'yi kapsayan bölgede.
-- **Araka Takada:** Hanako Takada'nın oğlu, ailenin muhtemel sıradaki lideri. Genç, soğukkanlı, gelenekçi, kibar ve mesafeli; babası gibi değil. Sibernetikleri sonradan takıldı, nedeni bilinmiyor. Aile hiyerarşisinde Siko-Amo'nun üstünde.
-- **Siko-Amo:** Takada ailesi için çalışan, sumo güreşçisini andıran iri bir koruma. Sakin, kibar, beklenmedik anda nüktedan. Sadece Araka'nın koruması değil; rütbesi, geçmişi ve görev kapsamı bilinmiyor.
+- **Araka Takada:** Hanako Takada'nın oğlu, ailenin muhtemel sıradaki lideri. Genç, soğukkanlı, gelenekçi, kibar ve mesafeli; babası gibi değil. Sibernetikleri sonradan takıldı, nedeni bilinmiyor. Aile hiyerarşisinde Siko-Amo'nun üstünde. Hanako'nun büyük oğlu; cenazede konuşma yaparken sahte grubun solisti onu böldü.
+- **Siko-Amo:** Takada ailesi için çalışan, sumo güreşçisini andıran iri bir koruma. Sakin, kibar, beklenmedik anda nüktedan. Sadece Araka'nın koruması değil; rütbesi, geçmişi ve görev kapsamı bilinmiyor. Cenazedeki sumo cüsseli koruma oydu: sahte grubun solistinin konuşmasından etkilenen tek kişiydi ve onu birlikte çalmaya davet etti.
 - Krematoryumun karşısında bir müzik grubu genellikle gece 00:00'da sahne alıyor. Grubun adı ve üyeleri bilinmiyor.
 
 ## Fragmanlar
@@ -136,4 +139,4 @@ Oyunda Yiğit'in açıkladıkları. Burada yazmayan ayrıntılar (örgütün di�
 
 ## Hesabı olmayanlar
 
-Siyahlı polisler, Hanako Takada (ölü), krematoryumdaki sumo cüsseli koruma, Japonca konuşan ses ve cesedi çaldıkları çete.
+Siyahlı polisler, Hanako Takada (ölü) ve Ayhan'ın telefonunu açan Tiger Claw üyesi.

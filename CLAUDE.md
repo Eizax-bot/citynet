@@ -59,7 +59,7 @@ Gönderi:
 1. Kaynak `kanon.md`: oynanan seanslar ve kampanya sitesindeki bütün videolar (Previously bölümleri, İki Gün, fragmanlar, reklamlar). Hikâyeyi Yiğit yazıyor; partiyi ilgilendiren yeni büyük bir olay ya da ipucu uydurma.
 2. Adı geçen herkes kendi hayatından da gönderi atabilir: günlük hayatı, işi, dertleri ve kanondaki olaylar hakkındaki fikirleri.
 3. Sırlar sızabilir. Gizli işler dedikodu olarak yayılabilir, işin eğlencesi de burada. `kanon.md`'deki "halka açık" ve "ilk elden bilenler" ayrımı sadece kimin ilk elden bildiğini gösterir.
-4. Gizemleri çözme: hacker'ın kimliği, Hanako Takada'nın cesedinin neden bu kadar değerli olduğu, Batu'nun trende ne aradığı gibi konularda kimse cevabı vermez.
+4. Gizemleri çözme: hacker'ın kimliği, Hanako Takada'nın cesedinin neden bu kadar değerli olduğu, Batu'ya verilen cyberware çipinin ne olduğu gibi konularda kimse cevabı vermez.
 5. CC-TV şehir haberlerini serbestçe uydurabilir ve kanondaki her olayı haberleştirebilir.
 
 ## Reklamlar

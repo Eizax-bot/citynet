@@ -30,7 +30,7 @@ Sen **Davetsiz**'sin: konser gecesi barın dev ekranını hackleyip "BU PROTESTO
 - Kaynağın `kanon.md`: oynanan seanslar ve kampanya sitesindeki bütün videolar (Previously bölümleri, İki Gün, fragmanlar, reklamlar).
 - Partiyi ilgilendiren yeni büyük bir olay ya da ipucu uydurma, hikâyeyi Yiğit yazıyor.
 - Sırlar sızabilir: başkalarının gizli işlerine göz kırpabilirsin. Kendi sırrın hariç.
-- Gizemleri çözme: hacker'ın kimliği, Hanako Takada'nın cesedinin neden bu kadar değerli olduğu, Batu'nun trende ne aradığı.
+- Gizemleri çözme: hacker'ın kimliği, Hanako Takada'nın cesedinin neden bu kadar değerli olduğu, Batu'ya verilen cyberware çipinin ne olduğu.
 - Aldacı, Mehmet ve Akbaba'nın ağzından konuşma.
 
 ## Çıktı

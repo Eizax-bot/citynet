@@ -86,6 +86,26 @@ Close-up of a black armored tactical jacket draped over a scratched metal crate 
 
 Dim, ransacked shipping-container home in a 2045 cyberpunk city at four in the morning, graffiti-covered corrugated metal walls, two electric guitars leaning side by side against the wall, one battered black guitar covered in stickers and one plain sunburst guitar with a thin layer of dust and an untouched cable coiled beside it, a long-haired man with a thick mustache in a studded black leather jacket sitting on the floor with his back against the wall next to them, knees up, face lit only by the cold blue glow of the phone in his hands, rain streaking down a small window, faint pink and cyan neon leaking in from the street, lonely, quiet, sleepless mood, gritty Cyberpunk RED style, cinematic lighting, no text
 
+### s03-038 (CC-TV)
+
+Grainy 2045 cyberpunk press photo of a crematorium funeral ceremony being interrupted, a young Japanese man with messy black hair, a small earring and a cold composed stare standing at a black lacquered lectern in a formal black mourning suit, white chrysanthemum wreaths and drifting incense smoke around him, in the foreground a musician in a cheap matching band uniform suit seen from behind raising his arms dramatically toward the mourners while two security guards in black suits grab his shoulders to pull him aside, mourners with chrome cybernetic arms and glowing eye implants staring coldly, at the edge of the frame a giant sumo-wrestler-sized bodyguard with a beard and a topknot watching the musician with a moved, delighted expression, red tiger claw scratch motifs on silk funeral banners, harsh camera flash, cold fluorescent light mixed with red neon reflections, Cyberpunk RED aesthetic, no text
+
+### s03-040 (Batu Yabanoğlu)
+
+Close-up in a cluttered 2045 cyberpunk nomad garage in the afternoon: a huge tattooed hand with thick fingers placing a small worn guitar pick into the open glove compartment of a battered, dust-covered black off-road muscle car; a few white chrysanthemum petals lie on the dashboard; through the side window a muddy handprint is smeared on the outside of the dented rear door; warm orange work lights mixed with dim neon, oil stains, scattered tools, gritty Cyberpunk RED style, shallow depth of field, no text
+
+### s03-041 (SMASH!)
+
+Glossy 2045 cyberpunk advertisement at a rainy neon-lit bus stop at night, a grimy street surveillance camera on a metal pole with a single glowing red-pupil lens looking down, a young person in a hooded jacket below holding a sleek chrome and hot-pink inhaler and exhaling a thick cloud of bright pink smoke that curls into a big handlebar mustache right in front of the camera lens, commuters waiting in the background, magenta and cyan neon reflections on wet asphalt, commercial product photography, Cyberpunk RED aesthetic, no text
+
+### s03-045 (Akbaba)
+
+Close-up of a cluttered tech repair workbench inside a cramped container workshop at night, 2045 cyberpunk; a scarred, battle-worn mechanical left arm of a man resting on the table, forearm panel open, shoulder servo housing exposed, one actuator bent and a snapped cable hanging loose; screwdrivers, small scrap parts and an oily rag scattered around, a magnifying lamp casting cold white light; a scoped sniper rifle leaning against the corrugated metal wall in the background, faint pink and cyan neon from a small window, gritty Cyberpunk RED style, the man's face not visible, no text
+
+### s03-048 (Mehmet)
+
+Ransacked shipping-container home at night in a 2045 cyberpunk city, overturned furniture, scattered clothes, papers and broken objects all over the floor, in the middle of the mess two instruments still standing upright, leaning back to back against each other: a battered black electric guitar covered in stickers and a sunburst four-string bass guitar, their headstocks touching at the top, a single dim bulb above casting a small warm pool of light on them, cold blue and pink neon leaking through a small rain-streaked window, dust floating in the air, no people, quiet, mournful, cinematic lighting, gritty Cyberpunk RED style, no text
+
 ## Profil fotoğrafları
 
 Kampanya sitesindeki portreler `gorseller/avatar/` içine kondu: aldaci, mehmet, akbaba, fil, melda, ayhan, mor-minder, cemil, balbocegi, joey, batu, caka, polis.
