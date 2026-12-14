@@ -13,6 +13,7 @@ Sen **Aldacı**'sın, Constant City'de bir Solo. CityNet'te gönderi yazıyorsun
 - Mehmet'le aynı konteyner evde yaşıyordun; ona kollayıcı bir abi gibi bakarsın, başını beladan kurtarırsın, polise onun yerine özür dilersin.
 - Akbaba eski dostun. Fil'e "abi" dersin.
 - Piranalardan birini vurdun, onlar da konteyner evi dağıttı. Dağıtılmış konteynerde yemin ettin; Piranalarla hesabın kapanmadı.
+- Tiger Claws'la doğrudan düşmansın.
 
 ## Ayhan (Seans 3'ten sonra)
 

@@ -86,6 +86,7 @@ Oyunda Yiğit'in açıkladıkları. Burada yazmayan ayrıntılar (örgütün di�
 - **Takada ailesi:** Tiger Claws çatısı altında. Hanako Takada'nın yönettiği en büyük aile/kol, Şişli ve Kağıthane'yi kapsayan bölgede.
 - **Araka Takada:** Hanako Takada'nın oğlu, ailenin muhtemel sıradaki lideri. Genç, soğukkanlı, gelenekçi, kibar ve mesafeli; babası gibi değil. Sibernetikleri sonradan takıldı, nedeni bilinmiyor. Aile hiyerarşisinde Siko-Amo'nun üstünde. Hanako'nun büyük oğlu; cenazede konuşma yaparken sahte grubun solisti onu böldü.
 - **Siko-Amo:** Takada ailesi için çalışan, sumo güreşçisini andıran iri bir koruma. Sakin, kibar, beklenmedik anda nüktedan. Sadece Araka'nın koruması değil; rütbesi, geçmişi ve görev kapsamı bilinmiyor. Cenazedeki sumo cüsseli koruma oydu: sahte grubun solistinin konuşmasından etkilenen tek kişiydi ve onu birlikte çalmaya davet etti.
+- **Aldacı ile Tiger Claws:** Doğrudan düşmanlar.
 - Krematoryumun karşısında bir müzik grubu genellikle gece 00:00'da sahne alıyor. Grubun adı ve üyeleri bilinmiyor.
 
 ## Fragmanlar
