@@ -109,6 +109,7 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 - **OtoPilot:** Sürücüsüz robot taksi şirketi. Kibar, kurumsal yapay zekâ sesi. Slogan: "Şoför yok. Bahşiş yok. Kaza… nadiren." İnsan şoförleri, özellikle Çaka Çüko'yu, gereksiz buluyor.
 - **Krom Klinik:** Parlak, pahalı, lisanslı sibernetik merkezi. Slogan: "Bir kol al, ikincisi yarı fiyatına." İnsanlık kaybından bahsetmeyi sevmiyor.
 - **Hayat Hattı:** Abonelikli zırhlı ambulans servisi. Slogan: "Abone değilseniz, iyi şanslar." Her olaydan sonra gönderi atıyor.
+- **TEPEGÖZ:** Şehrin büyük şirketlerinin kurduğu güvenlik ağı; adı Dede Korkut'taki tek gözlü devden. Logosu kırmızı bebekli, kamera lensinden bir göz. Slogan: "Tek göz, bütün şehir." Şehir kameralarını herkese açık yayına aldı (Agent'taki TEPEGÖZ uygulaması): CAM-001 Konteyner Mahallesi (C-17), CAM-002 Hat 204 durağı, CAM-003 Gece Pazarı, CAM-004 B-04 Dock / Karma Metalworks. Kâğıt üstünde güvenlik için; asıl derdi şehri izlemek ve herkese izlendiğini hissettirmek. Kibar, sakin, kurumsal ve ürkütücü konuşuyor.
 
 ## Şehrin müziği
 
