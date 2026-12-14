@@ -27,7 +27,7 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 - Mehmet "coşturucu" denen bir uyarıcıya bağımlı hale geldi.
 - Aldacı sunucu odasında Mehmet'e bırakılmış gizli bir notu cebine attı: "Partine davetsiz geldiğim için kusura bakma, güzel parti bu arada." Notu büyük ihtimalle hacker bıraktı.
 - Aldacı baygın hayranın cüzdanını alıp içine baktı ve geri koydu. Ardından Mehmet aynı cüzdandan 10 eb çekti.
-- Fixer Fil bara gelip "Gençler, size 2000 eb'lik özel bir görevim var." dedi: Hanako Takata adında ölü birinin cesedini cenazeden çalmak. Kim olduğu bilinmiyor. İş bir krematoryuma çıkıyor. Aldacı: "Bu iş bende abi."
+- Fixer Fil bara gelip "Gençler, size 2000 eb'lik özel bir görevim var." dedi: Hanako Takada adında ölü birinin cesedini cenazeden çalmak. O gece kim olduğu bilinmiyordu (sonradan açıklandı, bkz. "Takada ailesi ve Tiger Claws"). İş bir krematoryuma çıkıyor. Aldacı: "Bu iş bende abi."
 
 ## İki Gün (seanslar arası)
 
@@ -57,9 +57,9 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 ### Halka açık
 
 - Hareket hâlindeki bir trenin kokpitinde kart oynayan iki adam indirildi, trenden bir kasa kayboldu.
-- Hanako Takata'nın cenazesi bir krematoryumda yapıldı. Cenazede çalacak müzik grubu krematoryumun önünde, kendi vanının içinde indirilmiş hâlde bulundu. Onların logolu takımlarını giymiş başka üç müzisyen törende çaldı; solist berbat çaldı, diğer ikisi toparladı.
+- Hanako Takada'nın cenazesi bir krematoryumda yapıldı. Cenazede çalacak müzik grubu krematoryumun önünde, kendi vanının içinde indirilmiş hâlde bulundu. Onların logolu takımlarını giymiş başka üç müzisyen törende çaldı; solist berbat çaldı, diğer ikisi toparladı.
 - Tören başlayınca o sahte grubun solisti söz alıp konuştu: "Auranızla, sibernetik eşyalarınızla merhumu rahatsız ediyorsunuz." Salonda kimse etkilenmedi. Bir tek sumo güreşçisi cüssesindeki bir koruma etkilendi ve solisti birlikte çalmaya davet etti.
-- Tören sırasında Hanako Takata'nın tabutu sedyesiyle birlikte cenaze odasından kaçırıldı. Kapıdaki iki adam boğuldu, gassalın boğazı kesildi.
+- Tören sırasında Hanako Takada'nın tabutu sedyesiyle birlikte cenaze odasından kaçırıldı. Kapıdaki iki adam boğuldu, gassalın boğazı kesildi.
 - Ertesi gece Ayhan'ın CityNet hesabından Japonca tek bir gönderi düştü: "数えられた日々は、すぐに過ぎる。日を数え始めろ。" (Sayılı gün çabuk geçer. Gün saymaya başlayın.)
 
 ### İlk elden bilenler
@@ -74,6 +74,16 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 - Akbaba, Hanako'nun vücudundaki izleyiciyi söküp kırdı.
 - Çaka ekibi Fil'e götürdü. İşi gören Fil memnun kaldı ve kalan 1500 eb'yi hesaplara yatırdı.
 - Ayhan, cesedi çaldıkları çetenin elinde kaldı. Ölü mü diri mi, kimse bilmiyor. Kasada ne olduğu, Japonca sesin kim olduğu ve cesedi kimin elinden çaldıkları da bilinmiyor.
+
+## Takada ailesi ve Tiger Claws
+
+Oyunda Yiğit'in açıkladıkları. Burada yazmayan ayrıntılar (örgütün diğer bölgeleri ve aileleri, rütbeler, işler, geçmişler) henüz bilinmiyor, uydurma.
+
+- **Tiger Claws:** Constant City'de üç bölgeyi yöneten örgüt. CityNet'te resmî hesabı var.
+- **Takada ailesi:** Tiger Claws çatısı altında. Hanako Takada'nın yönettiği en büyük aile/kol, Şişli ve Kağıthane'yi kapsayan bölgede.
+- **Araka Takada:** Hanako Takada'nın oğlu, ailenin muhtemel sıradaki lideri. Genç, soğukkanlı, gelenekçi, kibar ve mesafeli; babası gibi değil. Sibernetikleri sonradan takıldı, nedeni bilinmiyor. Aile hiyerarşisinde Siko-Amo'nun üstünde.
+- **Siko-Amo:** Takada ailesi için çalışan, sumo güreşçisini andıran iri bir koruma. Sakin, kibar, beklenmedik anda nüktedan. Sadece Araka'nın koruması değil; rütbesi, geçmişi ve görev kapsamı bilinmiyor.
+- Krematoryumun karşısında bir müzik grubu genellikle gece 00:00'da sahne alıyor. Grubun adı ve üyeleri bilinmiyor.
 
 ## Fragmanlar
 
@@ -126,4 +136,4 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 
 ## Hesabı olmayanlar
 
-Siyahlı polisler, Hanako Takata (ölü), krematoryumdaki sumo cüsseli koruma, Japonca konuşan ses ve cesedi çaldıkları çete.
+Siyahlı polisler, Hanako Takada (ölü), krematoryumdaki sumo cüsseli koruma, Japonca konuşan ses ve cesedi çaldıkları çete.
