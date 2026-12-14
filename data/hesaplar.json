@@ -21,5 +21,5 @@
   {"id": "krom-klinik", "ad": "Krom Klinik", "kullanici": "kromklinik", "bio": "Bir kol al, ikincisi yarı fiyatına. 🦾 Lisanslı sibernetik merkezi.", "avatar": "gorseller/avatar/krom-klinik.jpg", "renk": "#7fdcff", "dogrulanmis": true},
   {"id": "hayat-hatti", "ad": "Hayat Hattı", "kullanici": "hayathatti", "bio": "7/24 zırhlı ambulans. Abone değilseniz, iyi şanslar. 🚑", "avatar": "gorseller/avatar/hayat-hatti.jpg", "renk": "#ff2a3a", "dogrulanmis": true},
   {"id": "rastavrit", "ad": "Rastavrit", "kullanici": "rastavrit.sound", "bio": "Piranaların reggae grubu. Sprey bizde, parti bizde, bas da bizde. 🌊🟥🟨🟩\nYeni single: Kravatlı Köpekbalığı", "avatar": "gorseller/avatar/rastavrit.jpg", "renk": "#19c45a", "dogrulanmis": false},
-  {"id": "tepegoz", "ad": "TEPEGÖZ", "kullanici": "tepegoz", "bio": "Tek göz, bütün şehir. 👁 Şehir kameraları artık herkese açık. Güvenliğiniz için.", "avatar": "gorseller/avatar/tepegoz.jpg", "renk": "#ff452e", "dogrulanmis": true}
+  {"id": "tepegoz", "ad": "TEPEGÖZ", "kullanici": "tepegoz", "bio": "TEPEGÖZ SECURITY DIVISION. Tek göz, bütün şehir. Your privacy is our priority. Your compliance is mandatory.", "avatar": "gorseller/avatar/tepegoz.jpg", "renk": "#ff452e", "dogrulanmis": true}
 ]

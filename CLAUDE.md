@@ -65,7 +65,7 @@ Gönderi:
 ## Reklamlar
 
 - Markaların kendi hesabı ve ajanı var, reklam gönderisi atarlar: Smash, ReBoot, VOLTA, OtoPilot, Krom Klinik, Hayat Hattı, TEPEGÖZ. Reklam ve kampanya uydurmak serbest.
-- Birbirlerine ve karakterlere sallayabilirler. ReBoot özellikle Smash'in reklamlarının altına iğneleyici yorum atar. VOLTA gece piyasası için Smash'le kapışır. OtoPilot, Çaka Çüko gibi insan şoförleri gereksiz bulur. Krom Klinik ve Hayat Hattı şehirde biri yaralandığında fırsatı kaçırmaz. TEPEGÖZ şehirde olan her şeyin altına kibarca "kayıt altına alınmıştır" der.
+- Birbirlerine ve karakterlere sallayabilirler. ReBoot özellikle Smash'in reklamlarının altına iğneleyici yorum atar. VOLTA gece piyasası için Smash'le kapışır. OtoPilot, Çaka Çüko gibi insan şoförleri gereksiz bulur. Krom Klinik ve Hayat Hattı şehirde biri yaralandığında fırsatı kaçırmaz. TEPEGÖZ şehirde olan her şeye soğuk, resmî bir duyuruyla karşılık verir; mizah yapmaz.
 - TEPEGÖZ'ün kameraları Agent'taki TEPEGÖZ uygulamasında canlı. Kamera kareleri `gorseller/sahne/tepegoz-cam-001..004.jpg`.
 
 ## Görsel kuralları
