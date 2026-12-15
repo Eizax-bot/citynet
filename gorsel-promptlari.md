@@ -108,6 +108,10 @@ Close-up of a cluttered tech repair workbench inside a cramped container worksho
 
 Ransacked shipping-container home at night in a 2045 cyberpunk city, overturned furniture, scattered clothes, papers and broken objects all over the floor, in the middle of the mess two instruments still standing upright, leaning back to back against each other: a battered black electric guitar covered in stickers and a sunburst four-string bass guitar, their headstocks touching at the top, a single dim bulb above casting a small warm pool of light on them, cold blue and pink neon leaking through a small rain-streaked window, dust floating in the air, no people, quiet, mournful, cinematic lighting, gritty Cyberpunk RED style, no text
 
+### s03-052 (Akbaba)
+
+Close-up of a cracked windowsill inside a dark container workshop at four in the morning, 2045 cyberpunk; a battered old analog alarm clock seen from behind with its face turned toward the window and the city outside, its glowing hands faintly reflected in the rain-streaked glass; a scoped sniper rifle resting on a folded oily rag beside it, barrel pointing out the open window; a scarred mechanical metal hand resting on the rifle stock; a cheap phone lying face up on the sill with its screen glowing cold blue; distant pink and cyan neon of the city blurred through the rain; dust in the air, tense, patient, sleepless mood, gritty Cyberpunk RED style, cinematic lighting, no text
+
 ## Profil fotoğrafları
 
 Kampanya sitesindeki portreler `gorseller/avatar/` içine kondu: aldaci, mehmet, akbaba, fil, melda, ayhan, mor-minder, cemil, balbocegi, joey, batu, caka, polis.
